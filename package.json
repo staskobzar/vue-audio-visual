@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@vueuse/core": "^14.2.1",
-    "vue": "^3.5.30"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.5",
@@ -47,11 +47,10 @@
     "@typescript-eslint/utils": "^8.60.0",
     "@vitejs/plugin-basic-ssl": "^2.3.0",
     "@vitejs/plugin-vue": "^6.0.7",
-    "@vitest/coverage-v8": "^4.1.7",
+    "@vitest/coverage-v8": "^4.1.12",
     "@vue/eslint-config-typescript": "^14.7.0",
     "@vue/test-utils": "^2.4.6",
     "@vue/tsconfig": "^0.9.0",
-    "c8": "^11.0.0",
     "eslint": "^10.4.0",
     "eslint-plugin-vue": "^10.9.1",
     "jsdom": "^29.0.0",
@@ -59,8 +58,8 @@
     "tsc-alias": "^1.8.16",
     "typescript": "~5.9.3",
     "vite": "^8.4.4",
-    "vitest": "^4.1.11",
+    "vitest": "^4.1.12",
     "vue-eslint-parser": "^10.4.0",
-    "vue-tsc": "^2.0.0"
+    "vue-tsc": "^3.4.4"
   }
 }
