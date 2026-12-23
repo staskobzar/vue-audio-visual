@@ -8,7 +8,9 @@ const tsParser = require('@typescript-eslint/parser');
 
 module.exports = [
   {
-    ignores: ['docs/**', 'dist/**'],
+    ignores: ['docs/**', 'dist/**', 'coverage/**', 'eslint.config.cjs']
+  },
+  {
     languageOptions: {
       parser: tsParser,
       parserOptions: {
