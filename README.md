@@ -13,12 +13,12 @@
 > Vue HTML5 audio visualization components
 
 - [Overview](#overview)
-- [Get started](#get-started)
+- [Get started](#gear-get-started)
   - [Install](#install)
   - [Use plugin](#use-plugin)
   - [Use component](#use-component)
   - [Composable functions](#composable-functions)
-- [API details](#api)
+- [API details](#gear-api)
   - [Common props](#common-props)
   - [AvLine props](#avline-props)
   - [AvBars props](#avbars-props)
